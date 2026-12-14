@@ -9,7 +9,7 @@ cask "supernie" do
   homepage "https://supernie.com/"
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "超级捏.app"
 
